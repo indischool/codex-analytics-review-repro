@@ -4,7 +4,6 @@
   "private": false,
   "type": "module",
   "scripts": {
-    "test": "node src/counter.test.js"
+    "test": "node src/counter.test.js && node src/shareToken.test.js"
   }
 }
-
